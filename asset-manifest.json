@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/brooks-psychologist-website/static/css/main.3631373a.css",
+    "main.js": "/brooks-psychologist-website/static/js/main.fff7aa94.js",
+    "static/js/453.fda33b0a.chunk.js": "/brooks-psychologist-website/static/js/453.fda33b0a.chunk.js",
+    "static/media/intt.jpg": "/brooks-psychologist-website/static/media/intt.ae4e73fdace49140dd31.jpg",
+    "static/media/banner.jpg": "/brooks-psychologist-website/static/media/banner.01de8e815ff52e5790d3.jpg",
+    "static/media/service3.jpg": "/brooks-psychologist-website/static/media/service3.a5eaa5e43de02011c4ab.jpg",
+    "static/media/service2.jpg": "/brooks-psychologist-website/static/media/service2.55df1ecdb5d5b990d7a9.jpg",
+    "static/media/service5.jpg": "/brooks-psychologist-website/static/media/service5.c588a2035b333ef2586d.jpg",
+    "static/media/service1.jpg": "/brooks-psychologist-website/static/media/service1.56166a55c52dadb36799.jpg",
+    "static/media/banner3.jpg": "/brooks-psychologist-website/static/media/banner3.a23e0cd4fe7bc8078c83.jpg",
+    "static/media/service4.jpg": "/brooks-psychologist-website/static/media/service4.4a8106a4928c4591a2dd.jpg",
+    "static/media/footer.jpg": "/brooks-psychologist-website/static/media/footer.5616d85fa4f7f3a751b0.jpg",
+    "static/media/banner2.jpg": "/brooks-psychologist-website/static/media/banner2.79ea25c08033c69b8194.jpg",
+    "static/media/service6.jpg": "/brooks-psychologist-website/static/media/service6.8476ca116657a4d9d648.jpg",
+    "index.html": "/brooks-psychologist-website/index.html",
+    "main.3631373a.css.map": "/brooks-psychologist-website/static/css/main.3631373a.css.map",
+    "main.fff7aa94.js.map": "/brooks-psychologist-website/static/js/main.fff7aa94.js.map",
+    "453.fda33b0a.chunk.js.map": "/brooks-psychologist-website/static/js/453.fda33b0a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3631373a.css",
+    "static/js/main.fff7aa94.js"
+  ]
+}
